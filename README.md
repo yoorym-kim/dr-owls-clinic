@@ -4,7 +4,7 @@
 
 A [Claude Code](https://claude.com/claude-code) hook plugin where Dr. Owl and his TA Cat look after your eyes, neck and back.
 
-[한국어](README.ko.md)
+[💖 한국어 README는 여기를 클릭해 주세요 !](README.ko.md)
 
 ## When they show up
 
