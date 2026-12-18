@@ -19,6 +19,31 @@ A [Claude Code](https://claude.com/claude-code) hook plugin where Dr. Owl and hi
 - Hooks run when you send a prompt, so there is no alarm on the dot.
 - Messages are shown to you only. They are not added to Claude's context.
 
+## Example
+
+```text
+   ,___,
+   (O,O)
+   /)_)
+  --""--
+Dr. Owl: Ah, you have come again! Welcome, my young friend. (hoo-hoo)
+  And how are those eyes of yours? I have prepared a little exercise.
+  1. Blink slowly, ten times.
+  2. Gaze at something far away for 20 seconds.
+  Now then, do begin.
+```
+
+```text
+   /\_/\
+  ( -.o )
+   > ^ <
+TA Cat: Yo, a whole hour in turtle mode? Up, up, up, meow!
+  1. Lace your fingers and reach for the ceiling!
+  2. Hands on hips, lean back a lil'!
+  3. Shrug shrug, roll those shoulders~
+  Oh yeah, the Doc says close your eyes while you're at it. Told ya, meow~
+```
+
 ## Install
 
 Requires [Node.js](https://nodejs.org). Run inside Claude Code:
