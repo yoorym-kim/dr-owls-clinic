@@ -1,6 +1,7 @@
 # 🦉 Dr. Owl's Clinic
 
-> Your health matters, dear developer ! - dr.Owl
+> Your health matters, dear developer ! - Dr.Owl
+
 A [Claude Code](https://claude.com/claude-code) hook plugin where Dr. Owl and his TA Cat look after your eyes, neck and back.
 
 [한국어](README.ko.md)
