@@ -1,4 +1,4 @@
-[💖 한국어 README 바로가기 ->](README.ko.md)
+[🔗 한국어 README 바로가기 ->](README.ko.md)
 
 # 🦉 Dr. Owl's Clinic
 

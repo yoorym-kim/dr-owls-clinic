@@ -1,10 +1,10 @@
+[🔗 English README 바로가기 ->](README.md)
+
 # 🦉 Dr. Owl's Clinic (부엉 박사의 진료소)
 
 > 당신의 건강은 소중해요, 개발자님! - 부엉 박사
 
 [Claude Code](https://claude.com/claude-code)를 쓰는 동안 부엉 박사와 냥조교가 눈·목·허리를 챙겨 주는 훅 플러그인이에요.
-
-[English](README.md)
 
 ## 언제 나오나요
 
