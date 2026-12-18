@@ -60,6 +60,18 @@ Requires [Node.js](https://nodejs.org). Run inside Claude Code:
 /plugin install dr-owls-clinic@dr-owls-clinic
 ```
 
+Installed correctly? Start a new session or send a message, and Dr. Owl shows up to greet you:
+
+```text
+   ,___,
+   (O,O)
+   /)_)
+  --""--
+Dr. Owl: Oho, a new patient, I mean, a new friend! Welcome. (hoo-hoo)
+  I am Dr. Owl, keeper of your eyes. TA Cat over there handles the stretching.
+  To mark our meeting, gaze far away for 20 seconds, if you please.
+```
+
 ## Language
 
 Korean on Korean system locales, English otherwise. Override with `DR_OWL_LANG=ko` or `en`.
