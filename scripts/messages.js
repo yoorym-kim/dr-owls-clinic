@@ -23,6 +23,9 @@ const block = (picture, text) => `\n${picture}\n${text}`;
 
 module.exports = {
   ko: {
+    welcome: block(owl, `부엉 박사: 오호, 새 환자, 아니 새 친구가 왔구먼! 반갑네. (부엉부엉)
+  나는 자네 눈을 돌볼 부엉 박사라네. 옆의 냥조교가 기지개를 맡지.
+  첫 만남이니 먼 곳을 20초만 바라보고 시작해 보게나.`),
     greeting: block(owl, `부엉 박사: 오, 오늘도 와주었군! 환영하네. (부엉부엉)
   눈 건강은 좀 어떤가? 자네를 위해 간단한 눈운동을 준비했다네.
   1. 눈을 천천히 10번 깜빡이게.
@@ -47,6 +50,9 @@ module.exports = {
   아 맞다, 박사님이 그러는데 눈도 살짝 감고 해보래. 난 전했다냥~`),
   },
   en: {
+    welcome: block(owl, `Dr. Owl: Oho, a new patient, I mean, a new friend! Welcome. (hoo-hoo)
+  I am Dr. Owl, keeper of your eyes. TA Cat over there handles the stretching.
+  To mark our meeting, gaze far away for 20 seconds, if you please.`),
     greeting: block(owl, `Dr. Owl: Ah, you have come again! Welcome, my young friend. (hoo-hoo)
   And how are those eyes of yours? I have prepared a little exercise.
   1. Blink slowly, ten times.

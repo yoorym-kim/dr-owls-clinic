@@ -16,6 +16,7 @@ It is a [Claude Code](https://claude.com/claude-code) hook plugin: while Claude 
 
 | When | What you get |
 |---|---|
+| Right after installing (first new session or message) | A one-time welcome from Dr. Owl |
 | First session of the day | Dr. Owl's greeting and a short eye exercise |
 | You hand over a task that looks long | 20-second eye rest or a 1-minute routine (quiet for 10 minutes after any notice) |
 | 60 minutes of work | Dr. Owl's eye exercise and TA Cat's stretch, taking turns |

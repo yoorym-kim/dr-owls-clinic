@@ -33,11 +33,13 @@ function handle(input, now, state, lang = 'ko') {
     return message;
   };
 
+  // 설치 직후 훅은 없어서, 인사한 적 없는 첫 이벤트에 환영 인사를 한다.
   if (input.hook_event_name === 'SessionStart') {
     const today = now.toLocaleDateString('sv'); // 로컬 날짜 YYYY-MM-DD
     if (state.greeted === today) return null;
+    const message = state.greeted ? text.greeting : text.welcome;
     state.greeted = today;
-    return notice(text.greeting);
+    return notice(message);
   }
 
   if (input.hook_event_name === 'Stop') {
@@ -55,6 +57,11 @@ function handle(input, now, state, lang = 'ko') {
 
   const prompt = (input.prompt || '').trim();
   if (prompt.startsWith('/')) return null;
+
+  if (!state.greeted) {
+    state.greeted = now.toLocaleDateString('sv');
+    return notice(text.welcome);
+  }
 
   if (state.worked >= HOURLY) {
     state.worked = 0;
