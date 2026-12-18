@@ -1,0 +1,6 @@
+{
+  "name": "dr-owls-clinic",
+  "owner": { "name": "yoorym-kim" },
+  "description": "부엉 박사와 냥조교의 눈·목·허리 진료소",
+  "plugins": [{ "name": "dr-owls-clinic", "source": "./" }]
+}
