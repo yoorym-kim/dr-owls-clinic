@@ -4,7 +4,13 @@
 
 > Your health matters, dear developer! - Dr. Owl
 
-A [Claude Code](https://claude.com/claude-code) hook plugin where Dr. Owl and his TA Cat look after your eyes, neck and back.
+Deep in a build, you forget to blink. Your neck creeps toward the monitor, and an hour is gone.
+So a small clinic has opened inside your terminal.
+
+- 🦉 **Dr. Owl**, the director. A solemn, kindly old owl who prescribes eye rest.
+- 🐱 **TA Cat**, the assistant. Cheeky and restless, drags you out of your chair to stretch.
+
+It is a [Claude Code](https://claude.com/claude-code) hook plugin: while Claude does the work, the two of them look after your eyes, neck and back.
 
 ## When they show up
 
@@ -63,4 +69,6 @@ General break reminders, not medical advice. See a doctor for pain or vision pro
 
 ## License
 
-MIT
+[MIT](LICENSE)
+
+☕ If the clinic helped, and we meet some day, buy me a coffee. Entirely optional.
